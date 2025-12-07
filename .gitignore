@@ -1,0 +1,11 @@
+# Arquivos de backup
+*.backup.*
+*.bak
+*~
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Pastas de configuração do Claude
+.claude/
